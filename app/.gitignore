@@ -1,0 +1,41 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# production
+/dist
+/build
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# local env files
+.vscode/
+.idea/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# bun
+/.bun
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+/.vite
+
+# Mac
+*.DS_Store
+
+# Windows
+Thumbs.db
+
+# JetBrains
+*.iml
